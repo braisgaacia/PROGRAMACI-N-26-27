@@ -1,6 +1,5 @@
 package ud3;
 
-import java.util.Arrays;
 import java.util.Random;
 
 public class ArraysUtil {
@@ -100,6 +99,7 @@ public class ArraysUtil {
 
     static int[] insertarEnPosicion(int[] t, int valor, int pos) {
         int[] tAux = new int[t.length + 1];
+
 
         // Copiar elementos anteriores a pos
         for (int i = 0; i < pos; i++)
